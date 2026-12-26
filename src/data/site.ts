@@ -146,8 +146,8 @@ export const PROJECTS: Project[] = [
     role: 'Lead Architect · Ainvest',
     badge: 'Production System',
     description:
-      'End-to-end financial AI agent platform architecture spanning agent harness, isolated cloud/local sandbox execution, preview proxy routing, unified memory service, and real-time execution observability.',
-    stack: 'Go · TypeScript · Python',
+      'End-to-end financial AI agent platform architecture spanning agent harness, isolated cloud/local sandbox execution, durable event streaming, unified memory service, and real-time execution observability.',
+    stack: 'TypeScript · Python',
   },
   {
     name: 'CAMEL',
@@ -193,7 +193,7 @@ export const EXPERIENCE: TimelineItem[] = [
       'Leading the backend and runtime architecture of Ainvest AIME, a production financial AI agent platform supporting both isolated cloud sandboxes and local device execution.',
     highlights: [
       'Architected the modular agent backend separating interaction gateways, streaming orchestration, unified personal memory, and execution runtimes.',
-      'Designed the agent harness, cloud-sandbox preview proxy, and cross-device session recovery for reliable long-running agent tasks.',
+      'Designed the agent harness, durable cloud execution runtime, and cross-device session recovery for reliable long-running agent tasks.',
       'Built local execution observability consoles and scoped automated verification workflows to coordinate parallel multi-service engineering.',
     ],
   },
