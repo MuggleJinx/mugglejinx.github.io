@@ -43,7 +43,6 @@ export const SITE = {
   github: 'https://github.com/MuggleJinx',
   linkedin: 'https://www.linkedin.com/in/xiaotian-jin-ba7786134',
   cvEn: '/pdf/resume-xiaotian-en.pdf',
-  cvZh: '/pdf/resume-xiaotian-zh.pdf',
   portrait: '/img/prof_pic.jpg',
   location: 'China',
   company: 'Ainvest',
