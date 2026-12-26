@@ -14,7 +14,7 @@ import {
   <header
     class="sticky top-0 z-40 border-b border-stone-200/70 dark:border-stone-800/70 bg-[#fafaf9]/85 dark:bg-[#0c0a09]/85 backdrop-blur-md"
   >
-    <div class="mx-auto max-w-3xl px-6 h-14 flex items-center justify-between">
+    <div class="mx-auto max-w-[840px] px-6 h-14 flex items-center justify-between">
       <a
         href="#top"
         class="font-serif text-base font-medium tracking-tight text-stone-900 dark:text-stone-100 hover:text-teal-700 dark:hover:text-teal-300 transition-colors"
@@ -77,44 +77,59 @@ import {
     </div>
   </header>
 
-  <main id="top" class="flex-1 mx-auto w-full max-w-3xl px-6 pt-14 pb-24 sm:pt-20">
+  <main id="top" class="flex-1 mx-auto w-full max-w-[840px] px-6 pt-10 pb-20 sm:pt-12">
     <!-- Hero / About -->
-    <section class="flex flex-col-reverse sm:flex-row sm:items-start gap-10 sm:gap-12">
-      <div class="flex-1 min-w-0">
-        <h1 class="font-serif text-4xl sm:text-[2.75rem] font-medium tracking-tight leading-[1.1] text-stone-900 dark:text-stone-50">
-          {SITE.name}
-          <span class="ml-2 font-sans text-base font-normal text-stone-400 dark:text-stone-500">
-            {SITE.chineseName}
-          </span>
-        </h1>
+    <section>
+      <div class="flex flex-col-reverse sm:flex-row sm:items-center gap-8 sm:gap-10">
+        <div class="flex-1 min-w-0">
+          <h1 class="font-serif text-4xl sm:text-[2.6rem] font-medium tracking-tight leading-[1.1] text-stone-900 dark:text-stone-50">
+            {SITE.name}
+            <span class="ml-2 font-sans text-base font-normal text-stone-400 dark:text-stone-500">
+              {SITE.chineseName}
+            </span>
+          </h1>
 
-        <p class="mt-3 text-base text-stone-600 dark:text-stone-400">
-          AI Agent Engineer at <a href={SITE.companyUrl} target="_blank" rel="noopener noreferrer" class="prose-link">{SITE.company}</a> · Ph.D. in Statistics, <a href={SITE.affiliationUrl} target="_blank" rel="noopener noreferrer" class="prose-link">KAUST</a>
-        </p>
+          <p class="mt-2.5 text-[15.5px] text-stone-600 dark:text-stone-400">
+            AI Agent Engineer at <a href={SITE.companyUrl} target="_blank" rel="noopener noreferrer" class="prose-link">{SITE.company}</a> · Ph.D. in Statistics, <a href={SITE.affiliationUrl} target="_blank" rel="noopener noreferrer" class="prose-link">KAUST</a>
+          </p>
 
-        <div class="mt-6 space-y-4 text-[15px] leading-[1.7] text-stone-700 dark:text-stone-300">
-          <p>
-            I build production AI agent systems and execution infrastructure. At <a href={SITE.companyUrl} target="_blank" rel="noopener noreferrer" class="prose-link">{SITE.company}</a>, I lead the architecture of <span class="font-medium text-stone-900 dark:text-stone-100">Ainvest AIME</span>, a financial AI agent platform—spanning agent harnesses, isolated cloud and local sandboxes, persistent memory, and cross-device task orchestration.
-          </p>
-          <p>
-            Previously, I was a core contributor at <a href="https://github.com/camel-ai/camel" target="_blank" rel="noopener noreferrer" class="prose-link">CAMEL-AI</a> working on multi-agent frameworks and agent workflow memory. I received my Ph.D. in Statistics from <a href={SITE.affiliationUrl} target="_blank" rel="noopener noreferrer" class="prose-link">KAUST</a> in April 2026 in the <a href={SITE.groupUrl} target="_blank" rel="noopener noreferrer" class="prose-link">{SITE.group}</a> group (advised by <a href={SITE.advisorUrl} target="_blank" rel="noopener noreferrer" class="prose-link">David Bolin</a>), where I developed the <a href="https://davidbolin.github.io/ngme2" target="_blank" rel="noopener noreferrer" class="prose-link font-mono text-[13.5px]">ngme2</a> R/C++ statistical modeling package.
-          </p>
+          <div class="mt-4 space-y-3 text-[15px] leading-[1.68] text-stone-700 dark:text-stone-300">
+            <p>
+              I build production AI agent systems and execution infrastructure. At <a href={SITE.companyUrl} target="_blank" rel="noopener noreferrer" class="prose-link">{SITE.company}</a>, I lead the architecture of <span class="font-medium text-stone-900 dark:text-stone-100">Ainvest AIME</span>, a financial AI agent platform—spanning agent harnesses, isolated cloud and local sandboxes, persistent memory, and cross-device task orchestration.
+            </p>
+            <p>
+              Previously, I was a core contributor at <a href="https://github.com/camel-ai/camel" target="_blank" rel="noopener noreferrer" class="prose-link">CAMEL-AI</a> working on multi-agent frameworks and agent workflow memory. I received my Ph.D. in Statistics from <a href={SITE.affiliationUrl} target="_blank" rel="noopener noreferrer" class="prose-link">KAUST</a> in April 2026 in the <a href={SITE.groupUrl} target="_blank" rel="noopener noreferrer" class="prose-link">{SITE.group}</a> group (advised by <a href={SITE.advisorUrl} target="_blank" rel="noopener noreferrer" class="prose-link">David Bolin</a>), where I developed the <a href="https://davidbolin.github.io/ngme2" target="_blank" rel="noopener noreferrer" class="prose-link font-mono text-[13.5px]">ngme2</a> R/C++ statistical modeling package.
+            </p>
+          </div>
         </div>
 
-        <!-- Focus tags -->
-        <div class="mt-6 flex flex-wrap gap-2">
+        <!-- Portrait -->
+        <div class="w-36 sm:w-48 shrink-0">
+          <div class="aspect-[3/4] overflow-hidden rounded-2xl border border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900 shadow-sm">
+            <img
+              src={SITE.portrait}
+              alt="Portrait of Xiaotian Jin"
+              class="h-full w-full object-cover object-top"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-width Focus Tags & Contact Bar -->
+      <div class="mt-6 pt-5 border-t border-stone-200/60 dark:border-stone-800/60 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="flex flex-wrap gap-1.5">
           {SITE.focusTags.map((tag) => (
-            <span class="rounded-full border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900/60 px-3 py-1 text-xs font-medium text-stone-600 dark:text-stone-400">
+            <span class="rounded-full border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900/60 px-2.5 py-0.5 text-xs font-medium text-stone-600 dark:text-stone-400">
               {tag}
             </span>
           ))}
         </div>
 
-        <!-- Primary links -->
-        <div class="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+        <div class="flex items-center gap-4 shrink-0 text-sm">
           <a
             href={`mailto:${SITE.email}`}
-            class="inline-flex items-center gap-1.5 text-stone-800 dark:text-stone-200 hover:text-teal-700 dark:hover:text-teal-300 transition-colors"
+            class="inline-flex items-center gap-1.5 text-stone-700 dark:text-stone-300 hover:text-teal-700 dark:hover:text-teal-300 transition-colors"
           >
             <svg class="h-4 w-4 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
               <rect width="20" height="16" x="2" y="4" rx="2"></rect>
@@ -126,7 +141,7 @@ import {
             href={SITE.github}
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 text-stone-800 dark:text-stone-200 hover:text-teal-700 dark:hover:text-teal-300 transition-colors"
+            class="inline-flex items-center gap-1.5 text-stone-700 dark:text-stone-300 hover:text-teal-700 dark:hover:text-teal-300 transition-colors"
           >
             <svg class="h-4 w-4 opacity-70" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
@@ -137,7 +152,7 @@ import {
             href={SITE.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 text-stone-800 dark:text-stone-200 hover:text-teal-700 dark:hover:text-teal-300 transition-colors"
+            class="inline-flex items-center gap-1.5 text-stone-700 dark:text-stone-300 hover:text-teal-700 dark:hover:text-teal-300 transition-colors"
           >
             <svg class="h-4 w-4 opacity-70" viewBox="0 0 24 24" fill="currentColor">
               <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
@@ -146,23 +161,11 @@ import {
           </a>
         </div>
       </div>
-
-      <!-- Portrait -->
-      <div class="w-36 sm:w-44 shrink-0">
-        <div class="aspect-[3/4] overflow-hidden rounded-2xl border border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900 shadow-sm">
-          <img
-            src={SITE.portrait}
-            alt="Portrait of Xiaotian Jin"
-            class="h-full w-full object-cover object-top"
-            loading="eager"
-          />
-        </div>
-      </div>
     </section>
 
     <!-- Experience -->
-    <section id="experience" class="mt-20 pt-12 border-t border-stone-200/80 dark:border-stone-800/80 scroll-mt-20">
-      <h2 class="font-serif text-2xl font-medium tracking-tight text-stone-900 dark:text-stone-100 mb-8">
+    <section id="experience" class="mt-10 pt-10 border-t border-stone-200/80 dark:border-stone-800/80 scroll-mt-20">
+      <h2 class="font-serif text-2xl font-medium tracking-tight text-stone-900 dark:text-stone-100 mb-6">
         Experience
       </h2>
       <div class="space-y-8">
@@ -199,8 +202,8 @@ import {
     </section>
 
     <!-- Featured Systems & Open Source -->
-    <section id="projects" class="mt-20 pt-12 border-t border-stone-200/80 dark:border-stone-800/80 scroll-mt-20">
-      <div class="flex items-baseline justify-between mb-8">
+    <section id="projects" class="mt-14 pt-10 border-t border-stone-200/80 dark:border-stone-800/80 scroll-mt-20">
+      <div class="flex items-baseline justify-between mb-6">
         <h2 class="font-serif text-2xl font-medium tracking-tight text-stone-900 dark:text-stone-100">
           Systems &amp; Open Source
         </h2>
@@ -267,8 +270,8 @@ import {
     </section>
 
     <!-- Selected Publications -->
-    <section id="publications" class="mt-20 pt-12 border-t border-stone-200/80 dark:border-stone-800/80 scroll-mt-20">
-      <div class="flex items-baseline justify-between mb-8">
+    <section id="publications" class="mt-14 pt-10 border-t border-stone-200/80 dark:border-stone-800/80 scroll-mt-20">
+      <div class="flex items-baseline justify-between mb-6">
         <h2 class="font-serif text-2xl font-medium tracking-tight text-stone-900 dark:text-stone-100">
           Selected Publications
         </h2>
@@ -379,8 +382,8 @@ import {
     </section>
 
     <!-- Education -->
-    <section id="education" class="mt-20 pt-12 border-t border-stone-200/80 dark:border-stone-800/80 scroll-mt-20">
-      <h2 class="font-serif text-2xl font-medium tracking-tight text-stone-900 dark:text-stone-100 mb-8">
+    <section id="education" class="mt-14 pt-10 border-t border-stone-200/80 dark:border-stone-800/80 scroll-mt-20">
+      <h2 class="font-serif text-2xl font-medium tracking-tight text-stone-900 dark:text-stone-100 mb-6">
         Education
       </h2>
       <div class="space-y-6">
@@ -413,7 +416,7 @@ import {
   </main>
 
   <footer class="border-t border-stone-200/70 dark:border-stone-800/70">
-    <div class="mx-auto max-w-3xl px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500 dark:text-stone-500">
+    <div class="mx-auto max-w-[840px] px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500 dark:text-stone-500">
       <p>© 2026 {SITE.name}. Feel free to reach out via email.</p>
       <p class="font-mono">Built with Astro & Tailwind CSS</p>
     </div>
