@@ -39,7 +39,7 @@ export const SITE = {
   description:
     'AI Agent Engineer at Ainvest (Ainvest AIME financial AI agent architecture) and Ph.D. in Statistics from KAUST. Building production agent harnesses, sandboxed execution runtimes, memory systems, and probabilistic computing tools.',
   url: 'https://mugglejinx.github.io',
-  email: 'xiaotian.jin@kaust.edu.sa',
+  email: 'jin.xiaotian.kim@gmail.com',
   github: 'https://github.com/MuggleJinx',
   linkedin: 'https://www.linkedin.com/in/xiaotian-jin-ba7786134',
   cvEn: '/pdf/resume-xiaotian-en.pdf',
