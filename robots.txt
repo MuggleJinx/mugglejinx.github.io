@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://mugglejinx.github.io/sitemap.xml
